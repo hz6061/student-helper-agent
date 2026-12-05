@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "学生优惠助手 · 浏览器执行桥（实验室版）",
+  "version": "0.4.1",
+  "description": "装好后，在学生优惠助手网页里和 AI 对话，AI 就能直接操作你的浏览器标签页（打开网页、读取动态页面正文和字段、点击、填写），并可转发智谱等跨域受限的 AI 接口请求。模型设置沿用网页里的配置。仅桌面电脑版 Chrome / Edge 可用，手机浏览器不支持扩展。",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "windows",
+    "webRequest",
+    "webRequestBlocking",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "学生优惠助手 · 浏览器执行桥",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://student-discount-checkup-wp23guhgn9v.qoder.website/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

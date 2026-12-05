@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  body{width:320px;margin:0;padding:14px 16px 16px;font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#2b2b2b;background:#fdfcf9}
+  h1{font-size:16px;margin:0 0 4px}
+  p{margin:0 0 10px;color:#6b6258;font-size:12px}
+  label{display:block;margin:8px 0 3px;font-size:12px;color:#5b534a}
+  input{width:100%;box-sizing:border-box;padding:8px 9px;border:1px solid #ddd4c5;border-radius:8px;background:#fff;font-size:13px}
+  input:focus{outline:none;border-color:#b99a63;box-shadow:0 0 0 3px rgba(216,192,142,.22)}
+  .row{display:flex;gap:8px;margin-top:12px}
+  button{flex:1;padding:8px 10px;border-radius:9px;border:1px solid transparent;font-size:13px;cursor:pointer}
+  #save{background:#f2ede3;border-color:#e2d8c6;color:#4a4137}
+  #fill{background:#1f2937;color:#fff}
+  #status{min-height:32px;margin-top:10px;font-size:12px;color:#6b6258}
+  .note{margin-top:8px;padding-top:8px;border-top:1px dashed #e6ddcf;font-size:11px;color:#7a7166}
+  a{color:#8a6a33}
+</style>
+</head>
+<body>
+  <h1>学生优惠助手 · 填写助手</h1>
+  <p>只在你点“填入当前页”时访问当前标签页，把下面三项填进申请页的空白输入框。不会读取其他网站，不会点提交，也不会绕过任何验证。</p>
+  <label for="p-name">姓名</label>
+  <input id="p-name" autocomplete="name" placeholder="与证件一致的姓名">
+  <label for="p-school">学校</label>
+  <input id="p-school" autocomplete="organization" placeholder="学校全称">
+  <label for="p-email">学校邮箱 / 常用邮箱</label>
+  <input id="p-email" autocomplete="email" placeholder="name@example.com">
+  <div class="row">
+    <button id="save" type="button">保存信息</button>
+    <button id="fill" type="button">填入当前页</button>
+  </div>
+  <div id="status">信息只保存在这台电脑的浏览器里。</div>
+  <div class="note">仅桌面版 Chrome / Edge；手机浏览器不支持扩展。只填充姓名为“空白”的文本框，填完请自己检查再提交。演示版未上架扩展商店，可在扩展管理页随时卸载。</div>
+  <script src="popup.js"></script>
+</body>
+</html>

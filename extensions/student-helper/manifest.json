@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "学生优惠助手 · 申请页填写助手（演示版）",
+  "version": "0.1.0",
+  "description": "在你点击后，把姓名、学校、邮箱填入当前申请页；只操作当前标签页，不自动提交、不绕过验证。",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "学生优惠助手"
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "homepage_url": "https://student-discount-checkup-wp23guhgn9v.qoder.website/"
+}
